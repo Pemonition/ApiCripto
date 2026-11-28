@@ -5,6 +5,11 @@ e alimenta o histórico de preços com dados reais da **API pública da Binance*
 
 Projeto acadêmico — Devs2Blu, disciplina de C#/API.
 
+## Capturas de tela
+
+> TODO: adicionar capturas em `docs/screenshots/` e referenciá-las aqui. Sugestão: `swagger.png`
+> (Swagger UI em http://localhost:5000/swagger) e `filtros.png` (resposta de `GET /api/ativo` com filtros).
+
 ---
 
 ## Atendimento ao enunciado
@@ -179,9 +184,9 @@ HTTP -> Controller -> Service -> Repository -> EF Core -> SQLite
 
 Dois documentos acompanham o projeto, com públicos diferentes:
 
-- **`manual-apicripto.html`** — como *usar* a API: cadastrar corretora, cadastrar ativo,
+- **[`docs/manual-apicripto.html`](docs/manual-apicripto.html)** — como *usar* a API: cadastrar corretora, cadastrar ativo,
   trazer preço, filtrar e ler os erros. Comece por aqui.
-- **`documentacao-apicripto.html`** — como a API foi *construída*: por que cada decisão
+- **[`docs/documentacao-apicripto.html`](docs/documentacao-apicripto.html)** — como a API foi *construída*: por que cada decisão
   foi tomada e como estender.
 
 ---
